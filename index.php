@@ -10,11 +10,17 @@
 <!-- NAVBAR -->
 <header>
     <h1>KashNews</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#biografi">Biografi</a>
+        <a href="#galeri">Galeri</a>
+    </nav>
 </header>
 
 <!-- HERO -->
 <section id="home">
-    <h2>Selamat Datang</h2>
+    <h1>Muhamad Fadlurrahman</h1>
+    <p>Backend Developer</p>
 </section>
 
 <!-- FADHLU -->
